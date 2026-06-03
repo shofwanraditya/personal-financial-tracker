@@ -151,12 +151,4 @@ Script seed membuat transaksi beberapa bulan terakhir dan budget bulan berjalan.
 - `GET /api/export/transactions.csv`
 - `GET /api/export/report.pdf`
 
-## Catatan Untuk Mahasiswa
 
-Bagian AI dibuat sederhana agar mudah dipahami:
-
-- Insight kategori dihitung dari perbandingan bulan ini dengan bulan sebelumnya.
-- Prediksi saldo akhir bulan memakai regresi linear dari histori saldo harian.
-- Rekomendasi penghematan diambil dari kategori pengeluaran terbesar.
-
-Pendekatan ini cukup ringan untuk dipelajari, tetapi tetap menunjukkan alur aplikasi AI end-to-end: data transaksi, analisis, model sederhana, lalu rekomendasi untuk user.
