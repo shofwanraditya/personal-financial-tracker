@@ -1,0 +1,8 @@
+type,amount,category,date,note
+income,8500000,gaji,2026-06-01,Gaji bulanan
+income,1500000,freelance,2026-06-03,Proyek desain
+expense,650000,makanan,2026-06-02,Belanja mingguan
+expense,250000,transportasi,2026-06-02,Bensin dan parkir
+expense,900000,tagihan,2026-06-04,Listrik dan internet
+expense,300000,hiburan,2026-06-05,Nonton dan makan
+expense,500000,kesehatan,2026-06-07,Obat dan vitamin
